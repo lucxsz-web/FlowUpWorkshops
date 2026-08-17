@@ -1,0 +1,5 @@
+[
+  { "id": 1, "nome": "Lucas Rodrigues", "totalWorkshopsParticipados": 3 },
+  { "id": 2, "nome": "Ana Beatriz Souza", "totalWorkshopsParticipados": 1 },
+  { "id": 3, "nome": "Marcos Vinícius Lima", "totalWorkshopsParticipados": 0 }
+]

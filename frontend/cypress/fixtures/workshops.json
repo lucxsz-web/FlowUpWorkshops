@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "nome": "Clean Architecture e DDD em .NET 8",
+    "dataRealizacao": "2026-08-20T16:00:00Z",
+    "descricao": "Workshop com foco em Domain-Driven Design e Clean Architecture.",
+    "colaboradoresPresentes": [
+      { "id": 1, "nome": "Lucas Rodrigues" },
+      { "id": 2, "nome": "Ana Beatriz Souza" }
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Testes Automatizados na Prática",
+    "dataRealizacao": "2026-05-14T16:00:00Z",
+    "descricao": "Introdução a testes unitários, integração e end-to-end.",
+    "colaboradoresPresentes": [
+      { "id": 1, "nome": "Lucas Rodrigues" }
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Introdução ao React",
+    "dataRealizacao": "2026-02-12T16:00:00Z",
+    "descricao": "Fundamentos de componentes, estado e hooks no React.",
+    "colaboradoresPresentes": []
+  }
+]
