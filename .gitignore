@@ -1,0 +1,27 @@
+# .NET build folders
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# User-specific files
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+*.pdb
+*.log
+
+# NuGet packages
+packages/
+*.nupkg
+*.snupkg
+
+# Secrets / local config
+appsettings.Local.json
+.env
+
+# OS files
+Thumbs.db
+.DS_Store

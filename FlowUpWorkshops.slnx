@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FlowUp.Api/FlowUp.Api.csproj" />
+    <Project Path="src/FlowUp.Domain/FlowUp.Domain.csproj" />
+    <Project Path="src/FlowUp.Infrastructure/FlowUp.Infrastructure.csproj" />
+  </Folder>
+</Solution>
