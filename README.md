@@ -166,10 +166,4 @@ O backend está configurado para aceitar requisições do frontend com CORS habi
 3. Push para o repositório
 4. Abra um Pull Request
 
-## 📄 Licença
-
-[Sua Licença Aqui]
-
----
-
 **Última atualização:** 2026-08-17
